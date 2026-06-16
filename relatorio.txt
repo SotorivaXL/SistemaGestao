@@ -1,0 +1,25 @@
+Relatório Gerencial
+===================
+
+Produtos com MAIOR estoque:
+Detergente Neutro (50), Café (50)
+
+Produtos com MENOR estoque:
+Caderno Universitário (12)
+
+Valor total do estoque: R$ 2.416,60
+Total de movimentações: 10
+Total de entradas registradas: 55
+Total de saídas registradas: 19
+
+Quantidade de produtos por categoria:
+- Alimento: 4
+- Limpeza: 1
+- Papelaria: 1
+
+Top 3 produtos com maior valor em estoque:
+ID | Nome      | Estoque | Preço    | Valor    
+---+-----------+---------+----------+----------
+1  | Arroz 5kg | 35      | R$ 27,90 | R$ 976,50
+6  | Café      | 50      | R$ 10,00 | R$ 500,00
+5  | Café 500g | 19      | R$ 16,40 | R$ 311,60

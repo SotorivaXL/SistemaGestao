@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "produto_id": 1,
+    "tipo": "E",
+    "quantidade": 10,
+    "data": "2026-06-01",
+    "observacao": "Reposição semanal"
+  },
+  {
+    "id": 2,
+    "produto_id": 2,
+    "tipo": "E",
+    "quantidade": 15,
+    "data": "2026-06-02",
+    "observacao": "Compra no atacado"
+  },
+  {
+    "id": 3,
+    "produto_id": 3,
+    "tipo": "S",
+    "quantidade": 5,
+    "data": "2026-06-02",
+    "observacao": "Venda balcão"
+  },
+  {
+    "id": 4,
+    "produto_id": 1,
+    "tipo": "S",
+    "quantidade": 2,
+    "data": "2026-06-03",
+    "observacao": "Venda cliente antigo"
+  },
+  {
+    "id": 5,
+    "produto_id": 4,
+    "tipo": "E",
+    "quantidade": 8,
+    "data": "2026-06-04",
+    "observacao": "Novo lote escolar"
+  },
+  {
+    "id": 6,
+    "produto_id": 5,
+    "tipo": "S",
+    "quantidade": 3,
+    "data": "2026-06-05",
+    "observacao": "Venda de cafeteria"
+  },
+  {
+    "id": 7,
+    "produto_id": 3,
+    "tipo": "E",
+    "quantidade": 20,
+    "data": "2026-06-06",
+    "observacao": "Reposição de limpeza"
+  },
+  {
+    "id": 8,
+    "produto_id": 2,
+    "tipo": "S",
+    "quantidade": 4,
+    "data": "2026-06-07",
+    "observacao": "Venda mercado local"
+  },
+  {
+    "id": 9,
+    "produto_id": 1,
+    "tipo": "E",
+    "quantidade": 2,
+    "data": "2026-06-15",
+    "observacao": ""
+  },
+  {
+    "id": 10,
+    "produto_id": 1,
+    "tipo": "S",
+    "quantidade": 5,
+    "data": "2026-06-15",
+    "observacao": ""
+  }
+]

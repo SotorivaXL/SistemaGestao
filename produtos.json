@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nome": "Arroz 5kg",
+    "categoria": "Alimento",
+    "preco": 27.9,
+    "estoque": 35
+  },
+  {
+    "id": 2,
+    "nome": "Feijão 1kg",
+    "categoria": "Alimento",
+    "preco": 8.5,
+    "estoque": 24
+  },
+  {
+    "id": 3,
+    "nome": "Detergente Neutro",
+    "categoria": "Limpeza",
+    "preco": 3.99,
+    "estoque": 50
+  },
+  {
+    "id": 4,
+    "nome": "Caderno Universitário",
+    "categoria": "Papelaria",
+    "preco": 18.75,
+    "estoque": 12
+  },
+  {
+    "id": 5,
+    "nome": "Café 500g",
+    "categoria": "Alimento",
+    "preco": 16.4,
+    "estoque": 19
+  },
+  {
+    "id": 6,
+    "nome": "Café",
+    "categoria": "Alimento",
+    "preco": 10.0,
+    "estoque": 50
+  }
+]
